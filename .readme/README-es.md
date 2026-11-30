@@ -327,6 +327,12 @@ Los planes del complemento y su grado de avance se mantienen como una lista marc
 
 ******
 
+#### v2.1.2
+
+_2026/12/01_
+
+- `Corrección` Cuando la apariencia del complemento no coincidía con la del sistema (por ejemplo, un sistema claro con el complemento siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del complemento. Ahora el complemento recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v2.1.1
 
 _2026/11/20_
@@ -344,13 +350,6 @@ _2026/10/17_
 - `Corrección` En la interfaz en árabe, 3-Hanzi CC ya no aparece invertido como Hanzi CC-3
 - `Corrección` En la interfaz en árabe, la página del historial de versiones ya no pega la fecha al número de versión, y las entradas que empiezan con una palabra en inglés como README se leen de derecha a izquierda como las demás
 - `Corrección` En la página del historial de versiones, los nombres como opencc y S2T de versiones anteriores ya no muestran acentos graves sobrantes, que en árabe además aparecían en el extremo opuesto de la línea
-
-#### v2.0.1
-
-_2026/10/05_
-
-- `Mejora` Los iconos del centro de plugins usan los tamaños, posiciones, imágenes claras y oscuras y fondos circulares ajustados en Icon Studio, conservando fuentes y parámetros reproducibles
-- `Mejora` Los iconos de información de la aplicación de Android comparten las imágenes y los fondos claros y oscuros de Icon Studio, conservando las imágenes transparentes del centro de plugins y las opciones del lanzador
 
 ##### Para ver más historial de versiones
 

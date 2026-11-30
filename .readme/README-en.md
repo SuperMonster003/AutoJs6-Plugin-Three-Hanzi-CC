@@ -327,6 +327,12 @@ The plugin's plans and progress are maintained as a checkable list in ROADMAP.md
 
 ******
 
+#### v2.1.2
+
+_2026/12/01_
+
+- `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+
 #### v2.1.1
 
 _2026/11/20_
@@ -344,13 +350,6 @@ _2026/10/17_
 - `Fix` In the Arabic interface, 3-Hanzi CC no longer appears reversed as Hanzi CC-3
 - `Fix` In the Arabic interface, the version history page no longer runs the date into the version number, and entries that start with an English word such as README now read right to left like the rest
 - `Fix` On the version history page, names such as opencc and S2T in older versions no longer show stray backquote symbols, which in Arabic also landed at the wrong end of the line
-
-#### v2.0.1
-
-_2026/10/05_
-
-- `Improvement` Plugin Center icons use the sizes, positions, light and dark artwork, and circular backgrounds adjusted in Icon Studio, retaining reproducible sources and parameters
-- `Improvement` Android App info icons share Icon Studio artwork and light/dark backgrounds while preserving transparent Plugin Center artwork and existing launcher choices
 
 ##### For more release history
 
