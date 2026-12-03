@@ -6,9 +6,10 @@
 
 # v2.1.2
 
-###### 2026/12/01
+###### 2026/12/03
 
 * `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+* `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
 
 # v2.1.1
 
