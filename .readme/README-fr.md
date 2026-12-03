@@ -441,7 +441,7 @@ Le code du projet est distribué sous la [Mozilla Public License 2.0](https://gi
 
 ******
 
-- Documentation AutoJs6 OpenCC: https://docs.autojs6.com/#/opencc
+- Documentation AutoJs6 OpenCC: https://supermonster003.github.io/AutoJs6-Documentation/#/opencc
 - Projet AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - Projet officiel OpenCC: https://github.com/BYVoid/OpenCC
 - Mentions tierces: https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/THIRD_PARTY_NOTICES.md

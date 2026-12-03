@@ -50,4 +50,4 @@ console.log(opencc.convert("汉字转换", "S2T")); // => 漢字轉換
 
 確認本插件已安裝, 並在 AutoJs6 的 "插件中心" 中處於啓用狀態, 然後重新運行腳本, 無需重啓 AutoJs6.
 
-全部方法與轉換類型見 [AutoJs6 文檔 > OpenCC](https://docs.autojs6.com/#/opencc), 其他資訊見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).
+全部方法與轉換類型見 [AutoJs6 文檔 > OpenCC](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc), 其他資訊見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).

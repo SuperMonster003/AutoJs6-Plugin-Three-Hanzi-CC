@@ -441,7 +441,7 @@ The project code is licensed under the [Mozilla Public License 2.0](https://gith
 
 ******
 
-- AutoJs6 OpenCC documentation: https://docs.autojs6.com/#/opencc
+- AutoJs6 OpenCC documentation: https://supermonster003.github.io/AutoJs6-Documentation/#/opencc
 - AutoJs6 project: https://github.com/SuperMonster003/AutoJs6
 - OpenCC official project: https://github.com/BYVoid/OpenCC
 - Third-party notices: https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/THIRD_PARTY_NOTICES.md

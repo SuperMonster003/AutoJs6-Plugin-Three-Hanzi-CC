@@ -50,4 +50,4 @@ console.log(opencc.convert("汉字转换", "S2T")); // => 漢字轉換
 
 تأكد من تثبيت هذه الإضافة وتفعيلها في "مركز الإضافات" في AutoJs6, ثم أعد تشغيل السكربت. لا حاجة إلى إعادة تشغيل AutoJs6.
 
-جميع الدوال وأنواع التحويل موجودة في [وثائق AutoJs6 > OpenCC](https://docs.autojs6.com/#/opencc), والمعلومات الأخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).
+جميع الدوال وأنواع التحويل موجودة في [وثائق AutoJs6 > OpenCC](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc), والمعلومات الأخرى في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).

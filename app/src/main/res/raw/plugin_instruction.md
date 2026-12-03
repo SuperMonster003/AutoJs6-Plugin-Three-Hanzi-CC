@@ -50,4 +50,4 @@ Open 3-Hanzi CC from the launcher to convert text; AutoJs6 is needed only when s
 
 Make sure this plugin is installed and enabled in "Plugin Center" of AutoJs6, then run the script again. AutoJs6 does not need a restart.
 
-See [AutoJs6 docs > OpenCC](https://docs.autojs6.com/#/opencc) for all methods and conversion types and the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC) for more information.
+See [AutoJs6 docs > OpenCC](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc) for all methods and conversion types and the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC) for more information.

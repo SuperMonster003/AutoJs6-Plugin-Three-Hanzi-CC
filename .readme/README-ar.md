@@ -441,7 +441,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- وثائق AutoJs6 OpenCC: https://docs.autojs6.com/#/opencc
+- وثائق AutoJs6 OpenCC: https://supermonster003.github.io/AutoJs6-Documentation/#/opencc
 - مشروع AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - مشروع OpenCC الرسمي: https://github.com/BYVoid/OpenCC
 - إشعارات الجهات الخارجية: https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/THIRD_PARTY_NOTICES.md

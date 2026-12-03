@@ -50,4 +50,4 @@ console.log(opencc.convert("汉字转换", "S2T")); // => 漢字轉換
 
 이 플러그인이 설치되어 있고 AutoJs6의 "플러그인 센터"에서 사용 설정되어 있는지 확인한 다음 스크립트를 다시 실행하세요. AutoJs6를 다시 시작할 필요는 없습니다.
 
-모든 메서드와 변환 유형은 [AutoJs6 문서 > OpenCC](https://docs.autojs6.com/#/opencc), 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC)를 참고하세요.
+모든 메서드와 변환 유형은 [AutoJs6 문서 > OpenCC](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc), 그 밖의 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC)를 참고하세요.

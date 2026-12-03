@@ -441,7 +441,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 OpenCC ドキュメント: https://docs.autojs6.com/#/opencc
+- AutoJs6 OpenCC ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation/#/opencc
 - AutoJs6 プロジェクト: https://github.com/SuperMonster003/AutoJs6
 - OpenCC 公式プロジェクト: https://github.com/BYVoid/OpenCC
 - サードパーティー通知: https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/THIRD_PARTY_NOTICES.md

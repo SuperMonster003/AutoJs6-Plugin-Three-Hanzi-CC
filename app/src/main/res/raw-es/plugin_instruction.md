@@ -50,4 +50,4 @@ Abre 3-Hanzi CC desde el lanzador para convertir texto; AutoJs6 solo es necesari
 
 Comprueba que este plugin esté instalado y activado en "Centro de plugins" de AutoJs6 y vuelve a ejecutar el script. No hace falta reiniciar AutoJs6.
 
-Todos los métodos y tipos de conversión están en [Documentación de AutoJs6 > OpenCC](https://docs.autojs6.com/#/opencc), y el resto de la información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).
+Todos los métodos y tipos de conversión están en [Documentación de AutoJs6 > OpenCC](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc), y el resto de la información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC).
