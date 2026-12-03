@@ -97,7 +97,7 @@
     },
     {
       "q": "Why is `opencc` unavailable in scripts running on the Node.js engine?",
-      "a": "`opencc` is currently exclusive to Rhino, the default JavaScript engine of AutoJs6; the Node.js runtime does not provide an implementation yet. See [ROADMAP.md]({{ roadmap_url }}) for related plans."
+      "a": "`opencc` is currently exclusive to Rhino, the default JavaScript engine of AutoJs6; the Node.js runtime does not provide an implementation."
     },
     {
       "q": "Does conversion require a network connection? Is long text slow?",
@@ -122,7 +122,7 @@
   "p_contract_service": "`ThreeHanziCcService` responds to the `{{ plugin_service_action }}` action (category `{{ plugin_service_category }}`), using `{{ plugin_aidl_interface }}` from opencc-api. Contract version 2 appends type discovery, batch conversion, and chained conversion after the original `getInfo()` and `convert(text, conversionType)` methods, and advertises its version and supported types through `PluginInfo.capabilities`; older hosts keep using the original methods and transaction numbers. A `WakeActivity` is also provided so the host can wake the plugin process.",
   "p_abi_reporting": "The plugin builds official OpenCC `{{ opencc_tag }}` directly at commit `{{ opencc_commit }}` with the matching release resources. Each ABI contains one statically linked, 16 KB-aligned `libopencc_jni.so`, and conversion remains fully offline.",
   "h3_roadmap": "Roadmap",
-  "p_roadmap": "The plugin's plans and progress are maintained as a checkable list in ROADMAP.md, organized by milestone with acceptance criteria, covering documentation and release experience, engineering and continuous integration, conversion capability enhancements, and runtime evolution. Unchecked items express intent rather than current capabilities; discussion via Issues is welcome.",
+  "p_roadmap": "The plugin's plans and progress are recorded as a checkable list in ROADMAP.md, organized by milestone with acceptance criteria, covering documentation and release experience, engineering and continuous integration, conversion capability enhancements, and runtime evolution. Unchecked items were not implemented.",
   "text_link_roadmap": "View ROADMAP.md",
   "h3_release_history": "Release History",
   "h5_for_more_release_history": "For more release history",

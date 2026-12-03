@@ -97,7 +97,7 @@
     },
     {
       "q": "Node.js エンジンのスクリプトで `opencc` が使えないのはなぜ?",
-      "a": "`opencc` は現在 Rhino (AutoJs6 の既定 JavaScript エンジン) 専用のグローバルオブジェクトで, Node.js ランタイムには対応する実装がまだありません. 関連する対応計画は [ROADMAP.md]({{ roadmap_url }}) を参照してください."
+      "a": "`opencc` は現在 Rhino (AutoJs6 の既定 JavaScript エンジン) 専用のグローバルオブジェクトで, Node.js ランタイムには対応する実装がありません."
     },
     {
       "q": "変換にネットワーク接続は必要? 長いテキストは遅くならない?",
@@ -122,7 +122,7 @@
   "p_contract_service": "`ThreeHanziCcService` は `{{ plugin_service_action }}` アクション (カテゴリ `{{ plugin_service_category }}`) に opencc-api の `{{ plugin_aidl_interface }}` で応答します. 契約バージョン 2 は既存の `getInfo()` と `convert(text, conversionType)` の後ろにタイプ検出, 一括変換, チェーン変換を追加し, `PluginInfo.capabilities` でバージョンと対応タイプを通知します; 古いホストは既存のメソッドとトランザクション番号をそのまま使用できます. ホストがプラグインプロセスを起動するための `WakeActivity` も提供します.",
   "p_abi_reporting": "プラグインはコミット `{{ opencc_commit }}` に固定した公式 OpenCC `{{ opencc_tag }}` と同一リリースのリソースを直接ビルドします. 各 ABI には静的リンクされ 16 KB 境界に整列した `libopencc_jni.so` が 1 つだけ含まれ, 変換は常に完全オフラインです.",
   "h3_roadmap": "開発ロードマップ",
-  "p_roadmap": "プラグインの機能計画と進捗はチェック可能なリストとして ROADMAP.md で管理されています. マイルストーンごとに整理され受け入れ条件が付記されており, ドキュメントとリリース体験, エンジニアリングと継続的インテグレーション, 変換機能の強化, ランタイムの進化などの方向をカバーします. 未チェックの項目は計画上の意向であり現行バージョンの機能ではありません. Issues でのディスカッションを歓迎します.",
+  "p_roadmap": "プラグインの機能計画と進捗はチェック可能なリストとして ROADMAP.md に記録されています. マイルストーンごとに整理され受け入れ条件が付記されており, ドキュメントとリリース体験, エンジニアリングと継続的インテグレーション, 変換機能の強化, ランタイムの進化などの方向をカバーします. 未チェックの項目は実装されていません.",
   "text_link_roadmap": "ROADMAP.md を見る",
   "h3_release_history": "リリース履歴",
   "h5_for_more_release_history": "その他のリリース履歴",

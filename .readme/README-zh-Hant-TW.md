@@ -257,7 +257,7 @@ console.log(opencc.s2t("汉字转换"));
 
 #### 為什麼 Node.js 引擎的腳本裡無法使用 `opencc`?
 
-`opencc` 目前是 Rhino (AutoJs6 預設 JavaScript 引擎) 專屬的全域物件, Node.js 執行環境尚未提供對應實作. 相關支援計畫可關注 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md).
+`opencc` 目前是 Rhino (AutoJs6 預設 JavaScript 引擎) 專屬的全域物件, Node.js 執行環境沒有對應實作.
 
 #### 轉換需要連線嗎? 長文字會不會很慢?
 
@@ -317,7 +317,7 @@ OpenCC resources SHA-256: 9ea0d303219b34d014d5c116677b5d325043beafb2c8a62ee889ca
 
 ******
 
-外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋文件與發布體驗, 工程化與持續整合, 轉換能力增強與執行環境演進等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.
+外掛的能力規劃與完成情況以可勾選清單記錄在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋文件與發布體驗, 工程化與持續整合, 轉換能力增強與執行環境演進等方向. 未勾選的條目沒有實作.
 
 - [檢視 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md)
 

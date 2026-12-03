@@ -257,7 +257,7 @@ Cela signifie qu'AutoJs6 n'a pas trouvé le plugin sur l'appareil. Installez le 
 
 #### Pourquoi `opencc` est-il indisponible dans les scripts exécutés sur le moteur Node.js?
 
-`opencc` est pour l'instant exclusif à Rhino, le moteur JavaScript par défaut d'AutoJs6; l'environnement d'exécution Node.js ne fournit pas encore d'implémentation correspondante. Consultez [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md) pour les plans associés.
+`opencc` est pour l'instant exclusif à Rhino, le moteur JavaScript par défaut d'AutoJs6; l'environnement d'exécution Node.js ne fournit pas d'implémentation correspondante.
 
 #### La conversion nécessite-t-elle une connexion réseau? Les textes longs sont-ils lents?
 
@@ -317,7 +317,7 @@ Le plugin compile directement OpenCC officiel `ver.1.4.2` au commit `025f371dc76
 
 ******
 
-Les plans du plugin et leur avancement sont tenus à jour sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la documentation et l'expérience de publication, l'ingénierie et l'intégration continue, le renforcement des capacités de conversion et l'évolution de l'environnement d'exécution. Les éléments non cochés expriment des intentions plutôt que des capacités actuelles; la discussion via Issues est la bienvenue.
+Les plans du plugin et leur avancement sont consignés sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la documentation et l'expérience de publication, l'ingénierie et l'intégration continue, le renforcement des capacités de conversion et l'évolution de l'environnement d'exécution. Les éléments non cochés n'ont pas été implémentés.
 
 - [Voir ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md)
 

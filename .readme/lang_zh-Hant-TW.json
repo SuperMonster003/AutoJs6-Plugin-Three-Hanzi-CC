@@ -97,7 +97,7 @@
     },
     {
       "q": "為什麼 Node.js 引擎的腳本裡無法使用 `opencc`?",
-      "a": "`opencc` 目前是 Rhino (AutoJs6 預設 JavaScript 引擎) 專屬的全域物件, Node.js 執行環境尚未提供對應實作. 相關支援計畫可關注 [ROADMAP.md]({{ roadmap_url }})."
+      "a": "`opencc` 目前是 Rhino (AutoJs6 預設 JavaScript 引擎) 專屬的全域物件, Node.js 執行環境沒有對應實作."
     },
     {
       "q": "轉換需要連線嗎? 長文字會不會很慢?",
@@ -122,7 +122,7 @@
   "p_contract_service": "`ThreeHanziCcService` 會回應 `{{ plugin_service_action }}` action (category `{{ plugin_service_category }}`), Binder 介面為 opencc-api 的 `{{ plugin_aidl_interface }}`. 契約版本 2 在原有 `getInfo()` 與 `convert(text, conversionType)` 之後追加類型探索, 批次轉換與鏈式轉換方法, 並透過 `PluginInfo.capabilities` 公告版本與支援類型; 舊版主程式繼續使用原有方法和交易編號. 另提供 `WakeActivity` 供主程式喚醒外掛處理程序.",
   "p_abi_reporting": "外掛直接建置固定在提交 `{{ opencc_commit }}` 的官方 OpenCC `{{ opencc_tag }}`, 並使用同一發行版的配套資源. 每個 ABI 僅包含一個靜態連結且按 16 KB 對齊的 `libopencc_jni.so`, 轉換始終完全離線.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap": "外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋文件與發布體驗, 工程化與持續整合, 轉換能力增強與執行環境演進等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.",
+  "p_roadmap": "外掛的能力規劃與完成情況以可勾選清單記錄在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋文件與發布體驗, 工程化與持續整合, 轉換能力增強與執行環境演進等方向. 未勾選的條目沒有實作.",
   "text_link_roadmap": "檢視 ROADMAP.md",
   "h3_release_history": "發行歷史",
   "h5_for_more_release_history": "更多發行歷史可參閱",

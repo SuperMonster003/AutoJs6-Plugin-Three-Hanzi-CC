@@ -257,7 +257,7 @@ AutoJs6가 기기에서 이 플러그인을 찾지 못했다는 뜻입니다. �
 
 #### Node.js 엔진 스크립트에서 `opencc`를 쓸 수 없는 이유는?
 
-`opencc`는 현재 Rhino (AutoJs6의 기본 JavaScript 엔진) 전용 전역 객체이며, Node.js 런타임에는 대응 구현이 아직 없습니다. 관련 지원 계획은 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md)를 참고하세요.
+`opencc`는 현재 Rhino (AutoJs6의 기본 JavaScript 엔진) 전용 전역 객체이며, Node.js 런타임에는 대응 구현이 없습니다.
 
 #### 변환에 네트워크 연결이 필요한가요? 긴 텍스트는 느려지지 않나요?
 
@@ -317,7 +317,7 @@ OpenCC resources SHA-256: 9ea0d303219b34d014d5c116677b5d325043beafb2c8a62ee889ca
 
 ******
 
-플러그인의 기능 계획과 진행 상황은 체크 가능한 목록 형태로 ROADMAP.md에서 관리됩니다. 마일스톤별로 정리되고 수용 기준이 붙어 있으며, 문서와 릴리스 경험, 엔지니어링과 지속적 통합, 변환 기능 강화, 런타임 진화 등의 방향을 포괄합니다. 체크되지 않은 항목은 계획상의 의향이며 현재 버전의 기능이 아닙니다. Issues에서의 토론을 환영합니다.
+플러그인의 기능 계획과 진행 상황은 체크 가능한 목록 형태로 ROADMAP.md에 기록되어 있습니다. 마일스톤별로 정리되고 수용 기준이 붙어 있으며, 문서와 릴리스 경험, 엔지니어링과 지속적 통합, 변환 기능 강화, 런타임 진화 등의 방향을 포괄합니다. 체크되지 않은 항목은 구현되지 않았습니다.
 
 - [ROADMAP.md 보기](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md)
 

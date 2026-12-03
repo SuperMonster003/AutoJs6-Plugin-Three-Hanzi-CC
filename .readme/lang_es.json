@@ -97,7 +97,7 @@
     },
     {
       "q": "¿Por qué `opencc` no está disponible en los scripts que se ejecutan en el motor Node.js?",
-      "a": "`opencc` es por ahora exclusivo de Rhino, el motor JavaScript predeterminado de AutoJs6; el entorno de ejecución de Node.js aún no ofrece una implementación correspondiente. Consulte [ROADMAP.md]({{ roadmap_url }}) para conocer los planes relacionados."
+      "a": "`opencc` es por ahora exclusivo de Rhino, el motor JavaScript predeterminado de AutoJs6; el entorno de ejecución de Node.js no ofrece una implementación correspondiente."
     },
     {
       "q": "¿La conversión requiere conexión a la red? ¿Los textos largos son lentos?",
@@ -122,7 +122,7 @@
   "p_contract_service": "`ThreeHanziCcService` responde a la acción `{{ plugin_service_action }}` (categoría `{{ plugin_service_category }}`) mediante `{{ plugin_aidl_interface }}` de opencc-api. La versión 2 del contrato agrega descubrimiento de tipos, conversión por lotes y conversión encadenada después de los métodos originales `getInfo()` y `convert(text, conversionType)`, y anuncia su versión y los tipos admitidos mediante `PluginInfo.capabilities`; los hosts antiguos conservan los métodos y números de transacción originales. También se proporciona una `WakeActivity` para despertar el proceso del complemento.",
   "p_abi_reporting": "El complemento compila directamente OpenCC oficial `{{ opencc_tag }}` en el commit `{{ opencc_commit }}` con los recursos de la misma versión. Cada ABI contiene un único `libopencc_jni.so` enlazado estáticamente y alineado a 16 KB; la conversión sigue siendo totalmente local.",
   "h3_roadmap": "Hoja de ruta",
-  "p_roadmap": "Los planes del complemento y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la documentación y la experiencia de publicación, la ingeniería y la integración continua, las mejoras de la capacidad de conversión y la evolución del entorno de ejecución. Los elementos sin marcar expresan intenciones, no capacidades actuales; la discusión mediante Issues es bienvenida.",
+  "p_roadmap": "Los planes del complemento y su grado de avance se registran como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la documentación y la experiencia de publicación, la ingeniería y la integración continua, las mejoras de la capacidad de conversión y la evolución del entorno de ejecución. Los elementos sin marcar no se implementaron.",
   "text_link_roadmap": "Ver ROADMAP.md",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Para ver más historial de versiones",

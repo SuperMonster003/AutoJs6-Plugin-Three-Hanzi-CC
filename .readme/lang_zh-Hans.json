@@ -97,7 +97,7 @@
     },
     {
       "q": "为什么 Node.js 引擎的脚本里用不了 `opencc`?",
-      "a": "`opencc` 目前是 Rhino (AutoJs6 默认 JavaScript 引擎) 专属的全局对象, Node.js 运行时暂未提供对应实现. 相关支持计划可关注 [ROADMAP.md]({{ roadmap_url }})."
+      "a": "`opencc` 目前是 Rhino (AutoJs6 默认 JavaScript 引擎) 专属的全局对象, Node.js 运行时没有对应实现."
     },
     {
       "q": "转换需要联网吗? 长文本会不会很慢?",
@@ -122,7 +122,7 @@
   "p_contract_service": "`ThreeHanziCcService` 响应 `{{ plugin_service_action }}` action (category `{{ plugin_service_category }}`), Binder 接口为 opencc-api 的 `{{ plugin_aidl_interface }}`. 契约版本 2 在原有 `getInfo()` 与 `convert(text, conversionType)` 之后追加类型发现, 批量转换与链式转换方法, 并通过 `PluginInfo.capabilities` 广告版本与支持类型; 旧宿主继续使用原有方法和事务编号. 另提供 `WakeActivity` 供宿主唤醒插件进程.",
   "p_abi_reporting": "插件直接构建固定在提交 `{{ opencc_commit }}` 的官方 OpenCC `{{ opencc_tag }}`, 并使用同一发行版的配套资源. 每个 ABI 仅包含一个静态链接且按 16 KB 对齐的 `libopencc_jni.so`, 转换始终完全离线.",
   "h3_roadmap": "开发路线图",
-  "p_roadmap": "插件的能力规划与完成情况以可勾选清单维护在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖文档与发布体验, 工程化与持续集成, 转换能力增强与运行时演进等方向. 未勾选条目表示规划意向而非当前版本能力, 欢迎通过 Issues 参与讨论.",
+  "p_roadmap": "插件的能力规划与完成情况以可勾选清单记录在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖文档与发布体验, 工程化与持续集成, 转换能力增强与运行时演进等方向. 未勾选的条目没有实施.",
   "text_link_roadmap": "查看 ROADMAP.md",
   "h3_release_history": "发行历史",
   "h5_for_more_release_history": "更多发行历史可参阅",

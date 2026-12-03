@@ -257,7 +257,7 @@ Esto significa que AutoJs6 no encontró el complemento en el dispositivo. Instal
 
 #### ¿Por qué `opencc` no está disponible en los scripts que se ejecutan en el motor Node.js?
 
-`opencc` es por ahora exclusivo de Rhino, el motor JavaScript predeterminado de AutoJs6; el entorno de ejecución de Node.js aún no ofrece una implementación correspondiente. Consulte [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md) para conocer los planes relacionados.
+`opencc` es por ahora exclusivo de Rhino, el motor JavaScript predeterminado de AutoJs6; el entorno de ejecución de Node.js no ofrece una implementación correspondiente.
 
 #### ¿La conversión requiere conexión a la red? ¿Los textos largos son lentos?
 
@@ -317,7 +317,7 @@ El complemento compila directamente OpenCC oficial `ver.1.4.2` en el commit `025
 
 ******
 
-Los planes del complemento y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la documentación y la experiencia de publicación, la ingeniería y la integración continua, las mejoras de la capacidad de conversión y la evolución del entorno de ejecución. Los elementos sin marcar expresan intenciones, no capacidades actuales; la discusión mediante Issues es bienvenida.
+Los planes del complemento y su grado de avance se registran como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la documentación y la experiencia de publicación, la ingeniería y la integración continua, las mejoras de la capacidad de conversión y la evolución del entorno de ejecución. Los elementos sin marcar no se implementaron.
 
 - [Ver ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Hanzi-CC/blob/master/ROADMAP.md)
 
